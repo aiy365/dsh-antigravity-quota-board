@@ -1,0 +1,58 @@
+{
+  "name": "dsh-antigravity-quota-board",
+  "version": "1.0.0",
+  "description": "Antigravity quota board plugin for DeepSeek Harness: per-account Gemini and Claude 5-hour / weekly remaining quota with reset countdowns.",
+  "license": "MIT",
+  "type": "module",
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "agy-usage-all.py",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/zh.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aiy365/dsh-antigravity-quota-board.git"
+  },
+  "homepage": "https://github.com/aiy365/dsh-antigravity-quota-board#readme",
+  "bugs": {
+    "url": "https://github.com/aiy365/dsh-antigravity-quota-board/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "antigravity",
+    "quota"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

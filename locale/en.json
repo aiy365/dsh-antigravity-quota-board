@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Antigravity quota board",
+    "description": "Adds an Antigravity quota board to the left sidebar. For every signed-in Antigravity (agy) account on this machine it shows the plan tier (for example ULTRA 20x or ULTRA 5x), remaining Claude and Gemini quota for the 5-hour and weekly windows with reset countdowns, and marks the active CLI account; a compact card also sits in the sidebar footer. Opening the board, choosing Refresh, or the hourly auto-refresh runs a local helper that queries the official agy CLI. The plugin displays only account, tier, status, remaining percentages, and reset times; it never shows or stores access tokens. Requires the Antigravity CLI, at least one signed-in account, Python 3 with cryptography, and OAuth desktop client credentials for token refresh; see the README. Disabling the plugin removes the sidebar entry, board page, footer card, and its data route."
+  }
+}

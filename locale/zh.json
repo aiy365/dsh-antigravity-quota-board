@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Antigravity 额度看板",
+    "description": "在左侧栏加入「Antigravity 额度看板」，为本机已登录的每个 Antigravity（agy）账号显示套餐档位（如 ULTRA 20x、ULTRA 5x）、Claude 与 Gemini 的 5 小时及周额度剩余量和重置倒计时，并标出当前命令行激活账号；侧栏底部另有一张紧凑卡片。打开看板、点击「刷新」或每小时自动刷新时，插件运行本机辅助脚本，通过官方 agy CLI 查询额度。插件只展示账号、档位、状态、剩余百分比与重置时间，不显示或保存访问令牌。使用前需要本机已安装 Antigravity CLI、至少登录一个账号、Python 3 与 cryptography，并配置 OAuth 桌面客户端凭据用于刷新令牌，详见 README。停用插件会移除侧栏入口、看板页面、底部卡片与其数据接口。"
+  }
+}

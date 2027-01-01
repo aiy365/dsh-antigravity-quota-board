@@ -16,7 +16,7 @@
 | 依赖 | 说明 |
 |---|---|
 | DSH | Desktop / Web profile，版本 `^0.4.0-rc.1`（在 0.4.0-rc.1 + Windows 11 上测试） |
-| Antigravity CLI | 官方 `agy`，至少登录一个账号；Windows 默认装在 `%LOCALAPPDATA%\agy\bin\agy.exe`，也可放在 `PATH`（测试版本 1.6.4） |
+| Antigravity CLI | 官方 `agy`，至少登录一个账号；Windows 默认装在 `%LOCALAPPDATA%\agy\bin\agy.exe`，也可放在 `PATH`（已在 1.6.4 和 1.6.7 上测试） |
 | Python | 3.10+，需要 `cryptography` 包（用于解密本机账号文件）；可用 `AGY_PYTHON` 指定解释器路径 |
 | OAuth 桌面客户端凭据 | 用于刷新 Google access token，见下方“配置” |
 
@@ -165,7 +165,7 @@ Requirements: DSH `^0.4.0-rc.1`, the official Antigravity CLI (`agy`) with at le
 
 Install: in DSH, open **Plugins → Add plugin** and enter `github:aiy365/dsh-antigravity-quota-board` (or a local directory path).
 
-Tested on Windows 11 with DSH 0.4.0-rc.1 and agy 1.6.4. Licensed under MIT.
+Tested on Windows 11 with DSH 0.4.0-rc.1 and agy 1.6.4 / 1.6.7. Licensed under MIT.
 
 ## 致谢
 
